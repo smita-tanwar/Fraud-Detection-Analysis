@@ -1,0 +1,9 @@
+# Ignore large datasets
+*.csv
+
+# Ignore Power BI files
+*.pbix
+
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
+
